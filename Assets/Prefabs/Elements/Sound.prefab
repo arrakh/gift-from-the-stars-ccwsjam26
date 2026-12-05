@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2660598543538556246, guid: e12e9676fdf2e3f4093759862b9502e0, type: 3}
+      propertyPath: ingredientId
+      value: dipper
+      objectReference: {fileID: 0}
     - target: {fileID: 7897629803497041951, guid: e12e9676fdf2e3f4093759862b9502e0, type: 3}
       propertyPath: m_Color.b
       value: 0.8584906
